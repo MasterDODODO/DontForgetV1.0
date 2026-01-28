@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- UI Colors -->
+    <color name="bg_main">#F5F7FA</color>
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_high">#E74C3C</color>
+    <color name="priority_medium">#F1C40F</color>
+    <color name="priority_low">#3498DB</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_blue">#3498DB</color>
+    <color name="accent_birthday">#FF80AB</color>
+    <color name="accent_medicine">#4DB6AC</color>
+    <color name="accent_meeting">#7986CB</color>
+    <color name="accent_other">#FBC02D</color>
+
+    <color name="logout_red">#FF5252</color>
+    <color name="glass_white">#E6FFFFFF</color>
+    <color name="glass_stroke">#40FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#FFFFFF</color>
+    <color name="gradient_end">#F5F7FA</color>
+</resources>
