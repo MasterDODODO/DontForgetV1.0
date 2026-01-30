@@ -25,17 +25,16 @@ public class TemplateFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        binding.cardBirthday.setOnClickListener(v -> 
-            NavHostFragment.findNavController(this).navigate(R.id.action_TemplateFragment_to_SettingsFragment));
-        
-        binding.cardMedicine.setOnClickListener(v -> 
-            NavHostFragment.findNavController(this).navigate(R.id.action_TemplateFragment_to_SettingsFragment));
+        binding.cardBirthday.setOnClickListener(v -> navigateToSettings(0));
+        binding.cardMedicine.setOnClickListener(v -> navigateToSettings(1));
+        binding.cardMeeting.setOnClickListener(v -> navigateToSettings(2));
+        binding.cardCustom.setOnClickListener(v -> navigateToSettings(3));
+    }
 
-        binding.cardMeeting.setOnClickListener(v -> 
-            NavHostFragment.findNavController(this).navigate(R.id.action_TemplateFragment_to_SettingsFragment));
-
-        binding.cardCustom.setOnClickListener(v -> 
-            NavHostFragment.findNavController(this).navigate(R.id.action_TemplateFragment_to_SettingsFragment));
+    private void navigateToSettings(int type) {
+        Bundle bundle = new Bundle();
+        bundle.putInt("templateType", type);
+        NavHostFragment.findNavController(this).navigate(R.id.action_TemplateFragment_to_SettingsFragment, bundle);
     }
 
     @Override
